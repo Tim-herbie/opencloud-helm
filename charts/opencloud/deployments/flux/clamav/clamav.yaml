@@ -97,7 +97,7 @@ spec:
           kind: Deployment
   values:
     kind: Deployment
-    replicaCount: 3
+    replicaCount: 2
 
     # The chart's HPA template omits `replicas` and needs metrics-server to scale.
     hpa:
