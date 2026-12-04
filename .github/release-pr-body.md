@@ -1,23 +1,25 @@
-## Release 3.2.3
+## Release 3.3.0
 
-Base: changes since 3.2.2.
+Base: changes since 3.2.3.
 
 OpenCloud version from values.yaml: 9.2.0
 
 ### Pull Requests
-- [#202](https://github.com/Tim-herbie/opencloud-helm/pull/202) chore(deps): update docker.io/opencloudeu/opencloud-rolling docker tag to v9.2.0
+- [#206](https://github.com/Tim-herbie/opencloud-helm/pull/206) feat(opencloud): add OpenCloud 9 support, ClamAV archive policy and MIME range check
+- [#205](https://github.com/Tim-herbie/opencloud-helm/pull/205) fix(clamav): pin two replicas and keep one scanner available
+- [#208](https://github.com/Tim-herbie/opencloud-helm/pull/208) Add Excalidraw extension
 
 ### Changelog
-## [3.2.3] - 2026-11-18
+## [3.3.0] - 2026-12-04
 
 ### Breaking Changes
 - None
 
 ### Features
-- None
+- [#206](https://github.com/Tim-herbie/opencloud-helm/pull/206) feat(opencloud): add OpenCloud 9 support, ClamAV archive policy and MIME range check
 
 ### Fixes
-- None
+- [#205](https://github.com/Tim-herbie/opencloud-helm/pull/205) fix(clamav): pin two replicas and keep one scanner available
 
 ### Chore / Docs / CI / Other
-- [#202](https://github.com/Tim-herbie/opencloud-helm/pull/202) chore(deps): update docker.io/opencloudeu/opencloud-rolling docker tag to v9.2.0
+- [#208](https://github.com/Tim-herbie/opencloud-helm/pull/208) Add Excalidraw extension
