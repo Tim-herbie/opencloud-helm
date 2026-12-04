@@ -221,7 +221,7 @@ webExtensions:
     # Draw.io extension
     drawio:
       enabled: true
-      tag: draw-io-2.2.0
+      tag: draw-io-2.2.1
     # Excalidraw extension
     excalidraw:
       enabled: false
@@ -229,7 +229,7 @@ webExtensions:
     # External Sites extension
     externalsites:
       enabled: true
-      tag: external-sites-2.1.0
+      tag: external-sites-2.2.0
     # Importer extension (1.x and 2.x image layouts are both supported)
     importer:
       enabled: true
@@ -245,7 +245,7 @@ webExtensions:
     # Unzip extension
     unzip:
       enabled: true
-      tag: unzip-2.1.0
+      tag: unzip-2.2.3
     # Arcade extension
     arcade:
       enabled: false
@@ -265,7 +265,7 @@ webExtensions:
     # Pastebin extension
     pastebin:
       enabled: false
-      tag: pastebin-2.1.0
+      tag: pastebin-2.2.1
     # Excalidraw whiteboards (.excalidraw files). Live collaboration uses the Yjs server.
     excalidraw:
       enabled: false
