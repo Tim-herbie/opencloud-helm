@@ -33,7 +33,7 @@ OpenCloud is a cloud collaboration platform that provides file sync and share, d
 | 9.0.0            | 3.2.1 |
 | 9.1.0            | 3.2.2 |
 | 9.2.0            | 3.2.3 |
-| 9.3.0            | 3.3.0 |
+| 9.3.0            | 3.3.0, 3.3.1 |
 
 
 ## 💡 Contributing
@@ -112,7 +112,7 @@ For deploying the full stack with FluxCD (external Keycloak, OpenLDAP, ClamAV), 
   ```sh
   helm install opencloud \
     oci://ghcr.io/tim-herbie/opencloud-helm/opencloud \
-    --version 3.3.0 \
+    --version 3.3.1 \
     --namespace opencloud \
     --create-namespace
   ```
