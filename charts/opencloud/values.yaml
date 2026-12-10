@@ -221,7 +221,7 @@ webExtensions:
     # Draw.io extension
     drawio:
       enabled: true
-      tag: draw-io-2.2.1
+      tag: draw-io-2.3.0
     # Excalidraw extension
     excalidraw:
       enabled: false
