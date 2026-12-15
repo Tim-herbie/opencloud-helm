@@ -4,6 +4,21 @@ All notable changes to this project will be documented in this file.
 
 <!-- release-bot:start -->
 
+## [3.4.0] - 2026-12-15
+
+### Breaking Changes
+- None
+
+### Features
+- [#216](https://github.com/Tim-herbie/opencloud-helm/pull/216) feat(opencloud): add storageUsersEventsNumConsumers value
+
+### Fixes
+- None
+
+### Chore / Docs / CI / Other
+- None
+
+
 ## [3.3.0] - 2026-12-09
 
 ### Breaking Changes
