@@ -535,6 +535,11 @@ opencloud:
   createDemoUsers: true
   # Keep upload sessions available while postprocessing policies and antivirus run.
   asyncUploads: true
+  # Number of concurrent storage-users event consumers (STORAGE_USERS_EVENTS_NUM_CONSUMERS).
+  # They process upload postprocessing events; more consumers increase parallelism
+  # but also CPU and memory usage. Only has an effect with asyncUploads: true.
+  # Empty = OpenCloud default. Example: 16
+  storageUsersEventsNumConsumers: ""
   # Guest access: share files and folders with people without an account, by email.
   # Needs SMTP (opencloud.smtp.enabled), which also starts the notifications service.
   # Guest sessions are signed with a key derived from OC_JWT_SECRET (initSecrets.jwtSecret).

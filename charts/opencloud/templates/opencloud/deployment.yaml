@@ -439,6 +439,11 @@ spec:
             # Keep the upload session available while postprocessing runs.
             - name: OC_ASYNC_UPLOADS
               value: {{ .Values.opencloud.asyncUploads | quote }}
+            {{- with .Values.opencloud.storageUsersEventsNumConsumers }}
+            # Concurrent consumers for storage-users (postprocessing) events.
+            - name: STORAGE_USERS_EVENTS_NUM_CONSUMERS
+              value: {{ include "opencloud.stringValue" . | quote }}
+            {{- end }}
             {{- with .Values.opencloud.searchExtractorSizeLimit }}
             - name: SEARCH_CONTENT_EXTRACTION_SIZE_LIMIT
               value: {{ int64 . | quote }}

@@ -207,6 +207,10 @@
           "type": ["string", "integer"],
           "pattern": "^[0-9]*$"
         },
+        "storageUsersEventsNumConsumers": {
+          "type": ["string", "integer"],
+          "pattern": "^[0-9]*$"
+        },
         "ldap": {
           "type": "object",
           "properties": {

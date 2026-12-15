@@ -315,6 +315,7 @@ This will prepend `my-registry.com/` to all image references in the chart. For e
 | `opencloud.defaultLanguage` | Default language for services and the web UI (ISO 639-1, e.g. `de`). Empty = English | `""` |
 | `opencloud.spacesDefaultQuota` | Default quota in bytes for new project spaces (`OC_SPACES_DEFAULT_QUOTA`, read by graph and frontend). Empty = OpenCloud default of 1 GB; `0` = no default quota. Existing spaces are not changed. Personal-space quotas per role: `opencloud.config.proxyRoleQuotas` | `""` |
 | `opencloud.archiverMaxSize` | Max size in bytes of zip archives for folder downloads. Empty = OpenCloud default | `""` |
+| `opencloud.storageUsersEventsNumConsumers` | Number of concurrent storage-users event consumers for upload postprocessing (`STORAGE_USERS_EVENTS_NUM_CONSUMERS`). Only effective with `opencloud.asyncUploads`. Empty = OpenCloud default | `""` |
 | `opencloud.guestLinks.enabled` | Enable guest access by email (see [Guest Links](#guest-links)). Requires `opencloud.smtp.enabled` | `false` |
 | `opencloud.thumbnails.maxInputImageFileSize` | Largest source image that gets a preview, e.g. `50MB`. Empty = OpenCloud default | `""` |
 | `opencloud.thumbnails.additionalSourceTypes` | Extra MIME types previews are requested for | `[]` |

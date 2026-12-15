@@ -60,6 +60,27 @@ tests:
             name: FRONTEND_ARCHIVER_MAX_SIZE
             value: "10000000000"
 
+  - it: should leave the storage-users event consumers at the OpenCloud default
+    template: opencloud/deployment.yaml
+    asserts:
+      - notContains:
+          path: spec.template.spec.containers[0].env
+          any: true
+          content:
+            name: STORAGE_USERS_EVENTS_NUM_CONSUMERS
+
+  - it: should set the storage-users event consumers when configured
+    template: opencloud/deployment.yaml
+    set:
+      opencloud:
+        storageUsersEventsNumConsumers: 16
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: STORAGE_USERS_EVENTS_NUM_CONSUMERS
+            value: "16"
+
   - it: should set the default language and archiver size when configured
     template: opencloud/deployment.yaml
     set:
