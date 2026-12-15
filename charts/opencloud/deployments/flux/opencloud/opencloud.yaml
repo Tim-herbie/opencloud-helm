@@ -134,6 +134,13 @@ spec:
     # Enable Yjs for real-time Markdown and .ocnote collaboration.
     yjs:
       enabled: true
+    # Collaborative Excalidraw whiteboards (live editing via Yjs above).
+    # The extension adds "Whiteboard" to the files "New" menu and quick-create bar
+    # itself; it does not need an appRegistry entry (that list is for WOPI apps).
+    webExtensions:
+      extensions:
+        excalidraw:
+          enabled: true
     opencloud:
       logLevel: info
       # Tika full-text extraction, but only for files <= 300 KiB.

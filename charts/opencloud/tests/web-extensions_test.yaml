@@ -96,7 +96,29 @@ tests:
           value: init-excalidraw
       - equal:
           path: spec.template.spec.initContainers[1].image
-          value: "docker.io/opencloudeu/web-extensions:excalidraw-1.2.0"
+          value: "docker.io/opencloudeu/web-extensions:excalidraw-1.3.0"
+      # A second init-excalidraw would make Kubernetes reject the pod (duplicate name).
+      - contains:
+          path: spec.template.spec.initContainers
+          content:
+            name: init-excalidraw
+          any: true
+          count: 1
+
+  - it: should copy the excalidraw extension only once
+    template: opencloud/web-extensions-init.yaml
+    set:
+      webExtensions:
+        extensions:
+          excalidraw:
+            enabled: true
+    asserts:
+      - matchRegex:
+          path: data["init-web-extensions.sh"]
+          pattern: "Initializing Excalidraw extension"
+      - notMatchRegex:
+          path: data["init-web-extensions.sh"]
+          pattern: "(?s)Initializing Excalidraw.*Initializing Excalidraw"
 
   - it: should not install apollon or bpmn by default
     template: opencloud/deployment.yaml
