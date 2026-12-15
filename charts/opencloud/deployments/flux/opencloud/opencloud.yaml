@@ -142,6 +142,9 @@ spec:
       # from a small compressed file can still be larger than the input.
       searchExtractorType: "tika"
       searchExtractorSizeLimit: "307200"   # 300 KiB, in bytes
+      # Concurrent upload postprocessing consumers (STORAGE_USERS_EVENTS_NUM_CONSUMERS).
+      # Raised from the OpenCloud default so bulk uploads (10k+ files) don't queue up.
+      storageUsersEventsNumConsumers: 16
       resources:
         requests:
           memory: 512Mi   # example; chart default is 128Mi
