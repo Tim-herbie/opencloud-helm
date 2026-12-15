@@ -643,8 +643,8 @@ imagor runs as a ClusterIP service only. It does not authenticate requests, so d
 | `webExtensions.extensions.maps.tag` | Maps image tag | `maps-3.1.1` |
 | `webExtensions.extensions.pastebin.enabled` | Enable Pastebin extension | `false` |
 | `webExtensions.extensions.pastebin.tag` | Pastebin image tag | `pastebin-2.1.0` |
-| `webExtensions.extensions.excalidraw.enabled` | Enable Excalidraw whiteboards (live collaboration via Yjs) | `false` |
-| `webExtensions.extensions.excalidraw.tag` | Excalidraw image tag | `excalidraw-1.2.0` |
+| `webExtensions.extensions.excalidraw.enabled` | Enable Excalidraw whiteboards (live collaboration via Yjs). Adds "Whiteboard" to the files "New" menu and quick-create bar | `false` |
+| `webExtensions.extensions.excalidraw.tag` | Excalidraw image tag | `excalidraw-1.3.0` |
 | `webExtensions.extensions.apollon.enabled` | Enable Apollon UML diagrams (live collaboration via Yjs) | `false` |
 | `webExtensions.extensions.apollon.tag` | Apollon image tag | `apollon-1.1.1` |
 | `webExtensions.extensions.bpmn.enabled` | Enable BPMN diagrams | `false` |
