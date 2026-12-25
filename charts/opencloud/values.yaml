@@ -253,7 +253,7 @@ webExtensions:
     # Cast extension
     cast:
       enabled: false
-      tag: cast-1.0.0
+      tag: cast-1.1.0
     # Maps extension
     maps:
       enabled: false
