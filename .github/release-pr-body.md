@@ -1,31 +1,39 @@
-## Release 3.3.0
+## Release 3.4.0
 
-Base: changes since 3.2.3.
+Base: changes since 3.3.0.
 
 OpenCloud version from values.yaml: 9.3.0
 
 ### Pull Requests
-- [#211](https://github.com/Tim-herbie/opencloud-helm/pull/211) chore(deps): update docker.io/opencloudeu/opencloud-rolling docker tag 9.3.0
-- [#156](https://github.com/Tim-herbie/opencloud-helm/pull/156) chore(deps): update opencloudeu/web-extensions docker tag
-- [#209](https://github.com/Tim-herbie/opencloud-helm/pull/209) Add proxyRoleMapping for oidc role mapping
-- [#206](https://github.com/Tim-herbie/opencloud-helm/pull/206) feat(opencloud): add OpenCloud 9 support, ClamAV archive policy and MIME range check
-- [#205](https://github.com/Tim-herbie/opencloud-helm/pull/205) fix(clamav): pin two replicas and keep one scanner available
-- [#208](https://github.com/Tim-herbie/opencloud-helm/pull/208) Add Excalidraw extension
+- [#219](https://github.com/Tim-herbie/opencloud-helm/pull/219) chore(deps): update docker.io/alpine/openssl docker tag to v3.5.10
+- [#222](https://github.com/Tim-herbie/opencloud-helm/pull/222) chore(deps): update docker.io/shumc/imagor docker tag to v1.11.0
+- [#221](https://github.com/Tim-herbie/opencloud-helm/pull/221) chore(deps): update docker.io/shumc/imagor docker tag to v1.10.8
+- [#220](https://github.com/Tim-herbie/opencloud-helm/pull/220) chore(deps): update docker.io/collabora/code docker tag to v26.04.7.1.1
+- [#213](https://github.com/Tim-herbie/opencloud-helm/pull/213) chore(deps): update opencloudeu/web-extensions docker tag to cast-1.1.0
+- [#218](https://github.com/Tim-herbie/opencloud-helm/pull/218) chore(deps): update alpine/openssl docker tag to v3.5.10
+- [#214](https://github.com/Tim-herbie/opencloud-helm/pull/214) chore(deps): update opencloudeu/web-extensions docker tag
+- [#215](https://github.com/Tim-herbie/opencloud-helm/pull/215) chore(deps): update opencloudeu/web-extensions docker tag to draw-io-2.3.0
+- [#217](https://github.com/Tim-herbie/opencloud-helm/pull/217) fix(web-extensions): remove duplicate Excalidraw and enable it in flux
+- [#216](https://github.com/Tim-herbie/opencloud-helm/pull/216) feat(opencloud): add storageUsersEventsNumConsumers value
 
 ### Changelog
-## [3.3.0] - 2026-12-09
+## [3.4.0] - 2026-12-26
 
 ### Breaking Changes
 - None
 
 ### Features
-- [#206](https://github.com/Tim-herbie/opencloud-helm/pull/206) feat(opencloud): add OpenCloud 9 support, ClamAV archive policy and MIME range check
+- [#216](https://github.com/Tim-herbie/opencloud-helm/pull/216) feat(opencloud): add storageUsersEventsNumConsumers value
 
 ### Fixes
-- [#205](https://github.com/Tim-herbie/opencloud-helm/pull/205) fix(clamav): pin two replicas and keep one scanner available
+- [#217](https://github.com/Tim-herbie/opencloud-helm/pull/217) fix(web-extensions): remove duplicate Excalidraw and enable it in flux
 
 ### Chore / Docs / CI / Other
-- [#211](https://github.com/Tim-herbie/opencloud-helm/pull/211) chore(deps): update docker.io/opencloudeu/opencloud-rolling docker tag 9.3.0
-- [#156](https://github.com/Tim-herbie/opencloud-helm/pull/156) chore(deps): update opencloudeu/web-extensions docker tag
-- [#209](https://github.com/Tim-herbie/opencloud-helm/pull/209) Add proxyRoleMapping for oidc role mapping
-- [#208](https://github.com/Tim-herbie/opencloud-helm/pull/208) Add Excalidraw extension
+- [#219](https://github.com/Tim-herbie/opencloud-helm/pull/219) chore(deps): update docker.io/alpine/openssl docker tag to v3.5.10
+- [#222](https://github.com/Tim-herbie/opencloud-helm/pull/222) chore(deps): update docker.io/shumc/imagor docker tag to v1.11.0
+- [#221](https://github.com/Tim-herbie/opencloud-helm/pull/221) chore(deps): update docker.io/shumc/imagor docker tag to v1.10.8
+- [#220](https://github.com/Tim-herbie/opencloud-helm/pull/220) chore(deps): update docker.io/collabora/code docker tag to v26.04.7.1.1
+- [#213](https://github.com/Tim-herbie/opencloud-helm/pull/213) chore(deps): update opencloudeu/web-extensions docker tag to cast-1.1.0
+- [#218](https://github.com/Tim-herbie/opencloud-helm/pull/218) chore(deps): update alpine/openssl docker tag to v3.5.10
+- [#214](https://github.com/Tim-herbie/opencloud-helm/pull/214) chore(deps): update opencloudeu/web-extensions docker tag
+- [#215](https://github.com/Tim-herbie/opencloud-helm/pull/215) chore(deps): update opencloudeu/web-extensions docker tag to draw-io-2.3.0
