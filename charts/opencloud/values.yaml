@@ -185,7 +185,7 @@ imagor:
   image:
     registry: docker.io
     repository: shumc/imagor
-    tag: "1.10.4"
+    tag: "1.10.8"
     pullPolicy: IfNotPresent
   # Largest source image in bytes that imagor accepts
   maxSourceSize: 50000000
